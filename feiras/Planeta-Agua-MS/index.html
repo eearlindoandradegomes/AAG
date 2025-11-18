@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="STYLE/variaveis.css">
+    <link rel="stylesheet" href="STYLE/style-menu.css">
+    <link rel="stylesheet" href="STYLE/style-index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <title>Planeta Água MS</title>
+</head>
+<body>
+    <!-- Menu  -->
+    <header class="menu-header">
+        <div class="logo-container">
+            <span class="logo-text">🌊 Planeta Água MS</span>
+        </div>
+        
+        <!-- Menu Toggle para Mobile -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="container" id="menu-container">
+            <nav>
+                <ul class="menu-nav">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#importancia">Importância</a></li>
+                    <li><a href="#numeros">Números</a></li>
+                    <li><a href="#quiz">Quiz</a></li>
+                </ul>
+            </nav>
+
+            <!-- Button - Modo claro e escuro -->
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </header>
+
+    <!-- Section Inicio  -->
+    <section class="inicio" id="inicio">
+        <div class="inicio-content">
+            <h1>Planeta Água</h1>
+            <h2>A cultura oceânica para enfrentar as mudanças climáticas no Mato Grosso do Sul</h2>
+            <h3>Descubra como os oceanos influenciam diretamente a vida no coração do Brasil 
+                e por que a preservação dos recursos hídricos é fundamental para o futuro do MS.
+            </h3>
+
+            <div class="area-button">
+                <a class="button" href="#quiz">Teste seus Conhecimentos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteudo Principal: Cards  -->
+    <section class="conteudo" id="importancia">
+        <div class="area-infs">
+            <h2>Por que a Cultura Oceânica é Crucial para o MS?</h2>
+            <p>Mesmo sem litoral, o Mato Grosso do Sul está intrinsecamente conectado aos oceanos através do ciclo hidrológico, 
+                clima global e biodiversidade aquática.</p>
+        </div>
+
+        <div class="area-cards">
+            <!-- Card 1 - Aquífero Guarani -->
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-front">
+                        <div class="card-icon"><i class="bi bi-droplet"></i></div>
+                        <h3>Aquífero Guarani</h3>
+                        <p>
+                            O MS abriga parte do Aquífero Guarani, uma das maiores 
+                            reservas de água doce subterrânea do mundo, com 1,2 milhão de km². 
+                            Esta reserva estratégica é afetada diretamente pelas mudanças climáticas 
+                            globais, que alteram padrões de recarga e qualidade da água.
+                        </p>
+                        <div class="flip-indicator">
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Girar</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img src="IMGs/Aquifero-Guarani.jpg" alt="Água subterrânea">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 - Pantanal -->
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-front">
+                        <div class="card-icon"><i class="bi bi-leaf"></i></div>
+                        <h3>Pantanal</h3>
+                        <p>
+                            O Pantanal, maior planície alagável do planeta com 150.000 km², funciona 
+                            como um "termômetro" das mudanças climáticas. O regime de cheias e secas 
+                            está sendo drasticamente alterado, afetando 3.500 espécies de plantas e 650
+                             espécies de aves que dependem deste ecossistema único.
+                        </p>
+                        <div class="flip-indicator">
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Girar</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img src="IMGs/Pantanal.jpg" alt="Pantanal">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 - Conexão Climática -->
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-front">
+                        <div class="card-icon"><i class="bi bi-thermometer"></i></div>
+                        <h3>Conexão Climática Global</h3>
+                        <p>
+                            Os oceanos absorvem 90% do excesso de calor causado pelas 
+                            mudanças climáticas e 30% do CO₂ emitido. Essa absorção influencia 
+                            diretamente o clima do MS, alterando temperatura, umidade e padrões 
+                            de chuva que afetam agricultura e recursos hídricos.
+                        </p>
+                        <div class="flip-indicator">
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Girar</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img src="IMGs/conexao-climatica.jpg" alt="Oceano e clima">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 - Biodiversidade Aquática -->
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-front">
+                        <div class="card-icon"><i class="bi bi-fish"></i></div>
+                        <h3>Biodiversidade Aquática</h3>
+                        <p>
+                            O MS possui 325 espécies de peixes de água doce, 
+                            muitas endêmicas. A alteração dos ciclos hidrológicos 
+                            devido às mudanças climáticas ameaça habitats críticos 
+                            para reprodução e alimentação, comprometendo a pesca artesanal 
+                            e comercial da região.
+                        </p>
+                        <div class="flip-indicator">
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Girar</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img src="IMGs/biodiversidade-aquatica.jpg" alt="Peixes">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 - Agricultura -->
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-front">
+                        <div class="card-icon"><i class="bi bi-plant"></i></div>
+                        <h3>Agricultura e Economia</h3>
+                        <p>
+                            O agronegócio representa 25% do PIB do MS, dependendo 
+                            criticamente da disponibilidade e regularidade hídrica. 
+                            Secas extremas e chuvas irregulares causadas pelas mudanças 
+                            climáticas já causam perdas de até R$ 2 bilhões anuais no setor.
+                        </p>
+                        <div class="flip-indicator">
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Girar</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img src="IMGs/acricultura-economia.png" alt="Agricultura">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 - Ciclo Hidrológico -->
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-front">
+                        <div class="card-icon"><i class="bi bi-arrow-clockwise"></i></div>
+                        <h3>Ciclo Hidrológico</h3>
+                        <p>
+                            Os oceanos são responsáveis por 86% da evaporação global
+                             que alimenta o ciclo da água. Mudanças na temperatura 
+                             dos oceanos alteram a formação de nuvens e distribuição 
+                             de chuvas, impactando diretamente os 2,8 milhões de habitantes 
+                             do MS.
+                        </p>
+                        <div class="flip-indicator">
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Girar</span>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <img src="IMGs/ciclo-hidrologico.jpg" alt="Ciclo da água">
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Section Cards Estatisticas  -->
+    <section class="Numbers-infs" id="numeros">
+        <div class="area-infs">
+            <h2>Números que Revelam a Urgência</h2>
+            <p>Dados científicos que demonstram a conexão entre oceanos, clima e o Mato Grosso do Sul</p>
+        </div>
+
+        <div class="area-cards-numbers">
+            <div class="card-numbers">
+                <h3>71%</h3>
+                <p>da superfície terrestre é coberta por oceanos</p>
+            </div>
+
+            <div class="card-numbers">
+                <h3>93%</h3>
+                <p>do calor extra do aquecimento global é absorvido pelos oceanos</p>
+            </div>
+
+            <div class="card-numbers">
+                <h3>50-80%</h3>
+                <p>do oxigênio que respiramos vem do fitoplâncton marinho</p>
+            </div>
+
+            <div class="card-numbers">
+                <h3>1.2°C</h3>
+                <p>aumento da temperatura global desde 1850</p>
+            </div>
+
+            <div class="card-numbers">
+                <h3>30%</h3>
+                <p>aumento nas secas extremas no Centro-Oeste</p>
+            </div>
+
+            <div class="card-numbers">
+                <h3>25%</h3>
+                <p>do CO₂ atmosférico é absorvido pelos oceanos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Quiz  -->
+    <section class="section-quiz" id="quiz">
+        <div class="area-infs">
+            <h2>Teste Seus Conhecimentos</h2>
+            <p>Quanto você aprendeu sobre a conexão entre oceanos e o Mato Grosso do Sul?</p>
+        </div>
+
+        <div class="area-quiz">
+            <!-- Tela Inicial -->
+            <div class="quiz-start" id="quiz-start">
+                <div class="quiz-start-content">
+                    <i class="bi bi-trophy"></i>
+                    <h3>Pronto para o desafio?</h3>
+                    <p>10 perguntas sobre cultura oceânica e mudanças climáticas no MS</p>
+                    <button class="quiz-button" id="start-quiz-button">Iniciar Quiz</button>
+                </div>
+            </div>
+
+            <div class="quiz-active" id="quiz-active" style="display: none;">
+                <!-- Barra de Progresso -->
+                <div class="progresso">
+                    <div class="progress">
+                        <div class="progresso-fill" id="progress-fill"></div>
+                    </div>
+                    <span class="progresso-text" id="progress-text">Pergunta 1 de 10</span>
+                </div>
+
+                <!-- Área da Pergunta -->
+                <div class="area-questoes">
+                    <h3 class="questoes-quiz" id="questoes-quiz"></h3>
+                    
+                    <div class="quiz-options" id="quiz-options">
+                    </div>
+
+                    <button class="quiz-btn quiz-next-btn" id="next-btn" style="display: none;">
+                        Próxima Pergunta
+                    </button>
+                </div>
+            </div>
+
+            <!-- Resultado -->
+            <div class="resultado" id="resultado-quiz" style="display: none;">
+                <div class="result-content">
+                    <div class="result-icon" id="result-icon"></div>
+                    <h3 id="result-title"></h3>
+                    <div class="result-score">
+                        <span class="score-number" id="score-number">0</span>
+                        <span class="score-total">/ 10</span>
+                    </div>
+                    <p id="result-message"></p>
+                    <button class="quiz-btn" id="restart-quiz-btn">Refazer Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section logos -->
+    <section class="parceiros-section" id="parceiros">
+        <div class="parceiros-container">
+            <div class="parceiro-card">
+                <img src="IMGs/logo-aag-code.png" alt="AAG Code" class="parceiro-logo">
+            </div>
+            
+            <div class="parceiro-card">
+                <img src="IMGs/logo-aag.png" alt="AAG" class="parceiro-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodape  -->
+    <footer>
+        <p>=== Produzido Por: Matheus Manja ===</p>
+    </footer>
+
+    <!-- Scripts:  -->
+    <script src="JS/js-menu.js"></script>
+    <script src="JS/js-index.js"></script>
+    <script src="JS/js-theme-toggle.js"></script>
+    <script src="JS/js-style-bolinhas.js"></script>
+</body>
+</html>
+
+<!-- Matheus Manja  -->
